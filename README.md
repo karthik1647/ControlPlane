@@ -275,4 +275,4 @@ Developed for the **Accenture Innovation Challenge 2026** (Track: AI Oversight &
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details. ✅
